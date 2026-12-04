@@ -8,7 +8,6 @@ android_app_import {
     apk: "Rhythm.apk",
     presigned: true,
     preprocessed: true,
-    skip_preprocessed_apk_checks: true,
     product_specific: true,
     dex_preopt: {
         enabled: false,
